@@ -1,0 +1,22 @@
+# Xcode : le projet (.xcodeproj) est versionné, pas les réglages personnels
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.build/
+.swiftpm/
+.DS_Store
+*.zip
+
+# Configuration et secrets : jamais dans le dépôt
+config.php
+config.local.php
+.env
+.env.*
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+*.sqlite
+*.db
