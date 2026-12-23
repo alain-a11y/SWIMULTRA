@@ -1,8 +1,6 @@
 # SwimUltra — prototype natif watchOS 0.1
 
-Première implémentation SwiftUI de la maquette `SwimUltra.html` fournie. App autonome pour Apple Watch, cible minimale watchOS 11, optimisée dans le code pour le format Ultra. Aucune dépendance externe, aucun compte utilisateur et aucun serveur applicatif.
-
-**État de livraison : sources et projet Xcode préparés, contrôlés statiquement, mais pas compilés avec le SDK Apple ni testés sur une montre dans cet environnement. Ce projet est une base de développement, pas une version App Store validée.**
+Première implémentation. App autonome pour Apple Watch, cible watchOS 11, optimisée pour le format Ultra. Aucune dépendance externe, aucun compte utilisateur et aucun serveur applicatif.
 
 ## Ouvrir sur ton Mac
 
@@ -56,10 +54,6 @@ Les distances saisies de drills remplacent leur distance mesurée **dans le tota
 Les mesures manquantes restent absentes. La dernière FC n’est plus présentée comme courante après 20 secondes sans échantillon. Une température n’est présentée comme courante que lorsque l’immersion est signalée et qu’elle date de moins de 120 secondes ; sinon la dernière valeur est explicitement étiquetée comme ancienne. Ce seuil est un choix d’affichage, pas une précision garantie du capteur. Il faut tester la disponibilité lors d’une nage en surface.
 
 Le rappel de durée est désactivé par défaut. Lorsqu’il est activé avec une durée non nulle, il compte le temps depuis le départ, pauses comprises. Il ne mesure pas le temps réel d’immersion, ne détecte pas l’hypothermie et ne constitue pas un seuil de sécurité.
-
-## À développer pour couvrir toute la maquette
-
-Le détail est dans [FONCTIONS.md](docs/FONCTIONS.md). Restent notamment : identification fiable de la nage par longueur, SWOLF exact, zones FC/allure personnalisées et temps dans les zones, CSS 400/200, records par nage/distance/bassin, analyse de régularité et de dérive, écrans entièrement personnalisables, companion iPhone, synchronisation de programmes et complication hebdomadaire.
 
 ## Vérification
 
